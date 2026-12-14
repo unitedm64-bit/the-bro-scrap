@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d0e18" />
+    <title>The Bro Scrap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=2" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="logo" data-route="home" aria-label="The Bro Scrap home">
+        THE <span>BRO</span> SCRAP
+      </button>
+      <nav class="top-actions" aria-label="Primary navigation">
+        <button class="icon-button" data-route="characters">Fighters</button>
+        <button class="icon-button" data-route="library">Library</button>
+      </nav>
+    </header>
+    <main id="app"></main>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="./app.js?v=2"></script>
+  </body>
+</html>
